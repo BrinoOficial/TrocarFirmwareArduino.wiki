@@ -5,6 +5,9 @@ Uma maneira simples e prática de alterar o firmware de um Arduino Uno utilizand
 
 ## Passos:
 O Projeto pode ser executado seguindo os passos:
+1. Instalar o FLIP
+2. Iniciar o Arduino em modo DFU
+3. Executar o arquivo .bat
 
 ## Componentes:
 - 1 x Arduino Uno R3
@@ -13,9 +16,6 @@ O Projeto pode ser executado seguindo os passos:
 
 ## Passo a passo:
 É recomendado que se faça o download do projeto para facilitar seu andamento!
-1. Instalar o FLIP
-2. Iniciar o Arduino em modo DFU
-3. Executar o arquivo .bat
 
 ### 1. Instalar o FLIP
 Para realizar a troca de firware pelo windows é necessário antes fazer download do programa FLIP desenvolvido pela ATMEL. O software pode ser baixado pelo link:
@@ -33,5 +33,5 @@ Após a instalação do programa execute o arquivo "TransformarEmArduino.bat" pa
 - Caso o processo ocorra de forma correta esta mensagem deve aparece pra você:
 ![CMD](https://raw.githubusercontent.com/BrinoOficial/TrocarFirmwareArduino/master/Imagens/CMDFirmware.png)
 
-- Caso apareça a seguinte mensagem de erro acesse [correção de erros](https://github.com/BrinoOficial/ControleCapacitivo/wiki/Corre%C3%A7%C3%A3o-de-erros)
+- Caso apareça a seguinte mensagem de erro acesse [correção de erros](https://github.com/BrinoOficial/TrocarFirmwareArduino/wiki/Corre%C3%A7%C3%A3o-de-erros)
 ![Erro](https://raw.githubusercontent.com/BrinoOficial/TrocarFirmwareArduino/master/Imagens/CorrecaoDeErro/1.jpeg)
