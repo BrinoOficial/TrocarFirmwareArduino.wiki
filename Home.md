@@ -28,7 +28,7 @@ Para fazer isso, basta fazer contato entre os dois pinos indicados na imagem com
 ![Arduino DFU](https://raw.githubusercontent.com/BrinoOficial/TrocarFirmwareArduino/master/Imagens/ArduinoDFU.JPG)
 
 ### 3. Executar o arquivo .bat
-Após a instalação do programa execute o arquivo "TransformarEmArduino.bat" para reinstalar o firmware do Arduino.
+Após a instalação do programa execute o arquivo "AtualizarFirware.bat" para reinstalar o firmware do Arduino.
 
 - Caso o processo ocorra de forma correta esta mensagem deve aparece pra você:
 ![CMD](https://raw.githubusercontent.com/BrinoOficial/TrocarFirmwareArduino/master/Imagens/CMDFirmware.png)
